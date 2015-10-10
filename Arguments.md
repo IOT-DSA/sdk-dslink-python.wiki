@@ -1,5 +1,5 @@
 ## Example
-```python SoundLink.py --broker http://broker.example.com/conn --log debug
+```python SoundLink.py --broker http://broker.example.com/conn --log debug```
 
 ## --broker
 Change the URL to the broker's conn endpoint.
